@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "page": "angular",
+    "title": "What is Angular?",
+    "content": "Angular is a platform and framework for building single-page client applications using HTML and TypeScript."
+  },
+  {
+    "id": 2,
+    "page": "angular",
+    "title": "Components",
+    "content": "Components are the main building blocks for Angular applications."
+  },
+  {
+    "id": 3,
+    "page": "javascript",
+    "title": "What is JavaScript?",
+    "content": "JavaScript is a lightweight, interpreted programming language with first-class functions."
+  },
+  {
+    "id": 4,
+    "page": "javascript",
+    "title": "Variables",
+    "content": "JavaScript has three ways to declare variables: var, let, and const."
+  },
+  {
+    "id": 5,
+    "page": "webdev",
+    "title": "What is Web Development?",
+    "content": "Web development is the work involved in developing a website for the Internet or an intranet."
+  },
+  {
+    "id": 6,
+    "page": "webdev",
+    "title": "HTML",
+    "content": "HTML is the standard markup language for creating web pages."
+  }
+]
